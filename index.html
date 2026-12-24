@@ -3,170 +3,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bindu M | Portfolio</title>
+    <title>Bindu M | Data Analyst Portfolio</title>
+    <meta name="description" content="Data analyst portfolio of Bindu M: profitability analysis, employee attrition prediction, Python, SQL, Excel and Power BI.">
+    <meta property="og:title" content="Bindu M | Data Analyst Portfolio">
+    <meta property="og:description" content="Dashboards and analysis projects in Python, SQL, Excel and Power BI.">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <h2 class="logo">Bindu M</h2>
+<nav>
+    <h2 class="logo">Bindu M</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#certifications">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <header>
-        <div class="hero-content">
-            <h1>Hello, I'm Bindu M</h1>
-            <h3>BCA Student | Data Analysis Enthusiast</h3>
-            </h3>
-            <p>
-                Passionate about Web Development, Python,
-                Data Visualization and Modern Technologies.
-            </p>
-            <a href="#projects" class="btn">View Projects</a>
-
-            <a href="Bindu_Resume.pdf"
-                class="btn resume-btn"
-                download>
-            Download Resume
-            </a>
-        </div>
-    </header>
-
-    <!-- About -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I am a BCA student with experience in Python,
-            HTML, CSS, JavaScript, React.js, Node.js and MySQL.
-            I enjoy building dashboards, working with data and
-            continuously improving my technical skills.
-        </p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-        <h2>Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="card">Python</div>
-            <div class="card">HTML</div>
-            <div class="card">CSS</div>
-            <div class="card">JavaScript</div>
-            <div class="card">React.js</div>
-            <div class="card">Node.js</div>
-            <div class="card">MySQL</div>
-            <div class="card">Power BI</div>
-            <div class="card">Git/GitHub</div>
-
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-    <h3>Cook Book</h3>
-
-    <p>
-        Virtual Kitchen Assistant built using
-        HTML, CSS and JavaScript.
-    </p>
-
-    <a href="https://github.com/bindu-gehloth/CookBook.git" target="_blank" class="project-btn">
-        View Project
-    </a>
-
-</div>
-
-    <div class="project-card">
-    <h3>LibSpace</h3>
-
-    <p>
-        A Digital Library Management System with
-        Authentication and CRUD operations for books.
-    </p>
-
-    <a href="https://github.com/bindu-gehloth/Lib_Space.git" class="project-btn">
-        View Project
-    </a>
+<header>
+    <div class="hero-content">
+        <h1>Hello, I'm Bindu M</h1>
+        <h3>Aspiring Data Analyst | BCA Student</h3>
+        <p>I turn raw data into clear business decisions using Python, SQL, Excel, Power BI and Streamlit.</p>
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="BINDU M (data analysis).pdf" class="btn resume-btn" download>Download Resume</a>
     </div>
 
-
-</div>
-    </section>
-
-    <!-- Certifications -->
-    <section id="certifications">
-        <h2>Certifications</h2>
-
-        <div class="skills-container">
-
-            <div class="card">Full Stack Web Development</div>
-            <div class="card">Cloud Computing</div>
-            <div class="card">MongoDB Admin Path</div>
-            <div class="card">IBM AI Fundamentals</div>
-
+    <div class="insight">
+        <h4>Tap a finding from my projects</h4>
+        <div class="tabs">
+            <button class="tab active" data-n="95" data-t="95% of gross profit came from just 5 Wonka Bar products.">Profit</button>
+            <button class="tab" data-n="12" data-t="One factory ran at about 12% margin. The others ran at 50–69%.">Margin</button>
+            <button class="tab" data-n="21" data-t="Random Forest looked accurate but had only 21% recall, so I chose XGBoost.">Attrition</button>
         </div>
-    </section>
+        <div id="dots" aria-hidden="true"></div>
+        <p id="insight-text" aria-live="polite">95% of gross profit came from just 5 Wonka Bar products.</p>
+    </div>
+</header>
 
-    <section id="achievements">
-    <h2>Achievements</h2>
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a BCA student at Bhaktavatsalam Memorial College for Women, Chennai, graduating in May 2027. I have completed data analysis internship projects in profitability and HR attrition, from data cleaning to deployed dashboards. I am looking for a Data Analyst role.</p>
+    <div class="stats">
+        <div><b data-count="10000">10,000</b><span>order records analysed</span></div>
+        <div><b data-count="5">5</b><span>Power BI dashboards or more</span></div>
+        <div><b data-count="8">8</b><span>member team led</span></div>
+    </div>
+</section>
 
+<section id="skills">
+    <h2>Skills</h2>
+    <p class="hint">Click a skill to see the projects that use it.</p>
     <div class="skills-container">
-        <div class="card">
-            Subject Topper - English
+        <button class="card skill" data-skill="python">Python (pandas)</button>
+        <button class="card skill" data-skill="sql">SQL / MySQL</button>
+        <button class="card skill" data-skill="excel">Excel</button>
+        <button class="card skill" data-skill="powerbi">Power BI</button>
+        <button class="card skill" data-skill="streamlit">Streamlit</button>
+        <button class="card skill" data-skill="ml">Machine Learning</button>
+        <button class="card skill" data-skill="web">HTML, CSS, JavaScript</button>
+        <button class="card skill" data-skill="aws">AWS</button>
+        <button class="card skill" data-skill="git">Git / GitHub</button>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <p class="hint" id="filter-note" aria-live="polite"></p>
+    <div class="project-container">
+
+        <div class="project-card" data-s="python excel streamlit git">
+            <h3>Product Profitability Analysis</h3>
+            <p>Nassau Candy Distributor: margin, sales volume and risk analysis.</p>
+            <details>
+                <summary>What I found</summary>
+                <ul>
+                    <li>5 products generate about 95% of gross profit.</li>
+                    <li>Kazookles sells in high volume at only about 8% margin.</li>
+                    <li>Flagged unusable future-dated Ship Date entries.</li>
+                </ul>
+            </details>
+            <a href="https://dashboard-01.streamlit.app/" class="project-btn" target="_blank">Live Dashboard</a>
+            <a href="https://github.com/bindu-gehloth/nassau-candy-dashboard" class="project-btn" target="_blank">GitHub Code</a>
         </div>
 
-        <div class="card">
-            Subject Topper - Hindi
+        <div class="project-card" data-s="python ml streamlit git">
+            <h3>Employee Attrition Prediction</h3>
+            <p>Unified Mentor: HR data to a five-tab risk scoring dashboard.</p>
+            <details>
+                <summary>How I built it</summary>
+                <ul>
+                    <li>EDA, four engineered features and SMOTE for class imbalance.</li>
+                    <li>Compared Logistic Regression, Random Forest and XGBoost on five metrics.</li>
+                    <li>Added SHAP explainability and an IEEE-format paper.</li>
+                </ul>
+            </details>
+            <a href="https://attrition-risk-dashboard.streamlit.app/" class="project-btn" target="_blank">Live Dashboard</a>
+            <a href="https://github.com/bindu-gehloth/attrition-dashboard" class="project-btn" target="_blank">GitHub Code</a>
+        </div>
+        <div class="project-card" data-s="powerbi">
+            <h3>Market Analysis Dashboard</h3>
+            <p>Power BI project at Varsav Academy. Led a team of 8 to analyse Kaggle datasets and identified 3 key market trends.</p>
+        </div>
+        <div class="project-card" data-s="web git">
+            <h3>LibSpace</h3>
+            <p>Digital library management system with secure login and CRUD operations, using JavaScript and MongoDB.</p>
+            <a href="https://github.com/bindu-gehloth/Lib_Space.git" class="project-btn" target="_blank">GitHub Code</a>
         </div>
 
-        <div class="card">
-            1st Place - BSNL Digital India &
-            Telecommunication Competition
+        <div class="project-card" data-s="web git">
+            <h3>Cook Book</h3>
+            <p>Virtual kitchen assistant built using HTML, CSS and JavaScript.</p>
+            <a href="https://github.com/bindu-gehloth/CookBook.git" class="project-btn" target="_blank">GitHub Code</a>
+        </div>
+        <div class="project-card" data-s="aws">
+            <h3>AWS VPC Peering</h3>
+            <p>Connected two Virtual Private Clouds and tested EC2 connectivity.</p>
         </div>
     </div>
-    </section>
+</section>
 
-    <!-- Contact -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+        <div class="card"><h3>Data Analysis Intern, Unified Mentor</h3><span>October 2026</span><p>Built and deployed the employee attrition prediction project.</p></div>
+        <div class="card"><h3>Data Analysis Intern, Nassau Candy Distributor</h3><span>August 2026</span><p>Analysed about 10,000 orders in Excel and built a Streamlit dashboard.</p></div>
+        <div class="card"><h3>AWS Intern, Quest Technologies</h3><span>July 2026</span><p>15-day cloud internship working with VPC and EC2.</p></div>
+        <div class="card"><h3>Power BI Trainee, Varsav Academy</h3><span>March 2026</span><p>Built 5+ dashboards, led 8 members and presented to 15+ stakeholders.</p></div>
+    </div>
+</section>
 
-        <div class="hero-icons">
-    <a href="https://github.com/bindu-gehloth" target="_blank">
-        <i class="fab fa-github"></i>
-    </a>
+<section id="education">
+    <h2>Education</h2>
+    <div class="timeline">
+        <div class="card"><h3>BCA, Bhaktavatsalam Memorial College for Women</h3><span>Expected May 2027</span><p>79.67%</p></div>
+        <div class="card"><h3>Class 12 (CBSE), Sri Venkateswara Vidhyalaya</h3><span>2024</span><p>88.8%</p></div>
+        <div class="card"><h3>Class 10 (CBSE), Sri Venkateswara Vidhyalaya</h3><span>2022</span><p>89.4%</p></div>
+    </div>
+</section>
 
-    <a href="https://www.linkedin.com/in/bindu-m-59314232a/" target="_blank">
-        <i class="fab fa-linkedin"></i>
-    </a>
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="skills-container">
+        <div class="card">Full Stack Web Development</div>
+        <div class="card">Cloud Computing</div>
+        <div class="card">MongoDB Database Administration</div>
+        <div class="card">IBM AI Fundamentals</div>
+        <div class="card">Agentblazer Champion (Salesforce)</div>
+    </div>
+</section>
 
-    <a href="mailto:bindugehlothm@gmail.com">
-        <i class="fas fa-envelope"></i>
-    </a>
-</div>
-    </section>
+<section id="achievements">
+    <h2>Achievements</h2>
+    <div class="skills-container">
+        <div class="card">Subject Topper, English</div>
+        <div class="card">Subject Topper, Hindi</div>
+        <div class="card">1st Place, BSNL Digital India &amp; Telecommunication Competition (intercollegiate)</div>
+        <div class="card">1st Place, Ramanujan Day Quiz (intracollegiate)</div>
+    </div>
+</section>
 
-    <footer>
-        <p>© 2026 Bindu M | Portfolio Website</p>
-    </footer>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="hero-icons">
+        <a href="https://github.com/bindu-gehloth" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/bindu-m-59314232a/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:bindugehlothm@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+</section>
 
+<footer>
+    <p>© 2026 Bindu M | Portfolio Website</p>
+</footer>
+
+<script>
+// Hide project buttons that have no link yet
+document.querySelectorAll('.project-btn[href=""]').forEach(a => a.style.display = 'none');
+
+// 100-dot finding chart
+const dots = document.getElementById('dots');
+for (let i = 0; i < 100; i++) dots.appendChild(document.createElement('i'));
+function light(n) {
+    [...dots.children].forEach((d, i) => d.classList.toggle('on', i < n));
+}
+light(95);
+document.querySelectorAll('.tab').forEach(tab => tab.onclick = () => {
+    document.querySelector('.tab.active').classList.remove('active');
+    tab.classList.add('active');
+    light(+tab.dataset.n);
+    document.getElementById('insight-text').textContent = tab.dataset.t;
+});
+
+// Skill filter
+const skills = document.querySelectorAll('.skill');
+skills.forEach(btn => btn.onclick = () => {
+    const on = !btn.classList.contains('active');
+    skills.forEach(b => b.classList.remove('active'));
+    btn.classList.toggle('active', on);
+    let count = 0;
+    document.querySelectorAll('.project-card').forEach(card => {
+        const show = !on || card.dataset.s.split(' ').includes(btn.dataset.skill);
+        card.hidden = !show;
+        if (show) count++;
+    });
+    document.getElementById('filter-note').textContent = !on ? '' :
+        count ? `Showing ${count} project(s) using ${btn.textContent}. Click the skill again to reset.`
+              : `No project card for ${btn.textContent} yet. Click the skill again to reset.`;
+    if (on) document.getElementById('projects').scrollIntoView();
+});
+
+// Count-up numbers when visible
+const watcher = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    watcher.unobserve(e.target);
+    const end = +e.target.dataset.count, start = performance.now();
+    (function step(now) {
+        const p = Math.max(0, Math.min((now - start) / 1200, 1));
+        e.target.textContent = Math.round(end * p).toLocaleString('en-US');
+        if (p < 1) requestAnimationFrame(step);
+    })(start);
+}));
+document.querySelectorAll('[data-count]').forEach(el => watcher.observe(el));
+</script>
 </body>
 </html>
